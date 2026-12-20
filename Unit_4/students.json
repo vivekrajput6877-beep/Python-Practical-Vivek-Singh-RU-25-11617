@@ -1,0 +1,80 @@
+{
+    "overall": {
+        "mean": 79.3,
+        "min": 59,
+        "max": 95,
+        "count": 10
+    },
+    "by_branch": {
+        "CSE": {
+            "mean": 80.75,
+            "min": 59,
+            "max": 92,
+            "count": 4
+        },
+        "ECE": {
+            "mean": 84,
+            "min": 76,
+            "max": 95,
+            "count": 3
+        },
+        "ME": {
+            "mean": 72.67,
+            "min": 67,
+            "max": 78,
+            "count": 3
+        }
+    },
+    "threshold": 75,
+    "qualified_records": [
+        {
+            "ID": "1",
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": "88",
+            "Status": "Active"
+        },
+        {
+            "ID": "2",
+            "Name": "Riya",
+            "Branch": "ECE",
+            "Score": "76",
+            "Status": "Active"
+        },
+        {
+            "ID": "3",
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": "92",
+            "Status": "Active"
+        },
+        {
+            "ID": "5",
+            "Name": "Ishaan",
+            "Branch": "ECE",
+            "Score": "81",
+            "Status": "Active"
+        },
+        {
+            "ID": "8",
+            "Name": "Sara",
+            "Branch": "ECE",
+            "Score": "95",
+            "Status": "Active"
+        },
+        {
+            "ID": "9",
+            "Name": "Arjun",
+            "Branch": "CSE",
+            "Score": "84",
+            "Status": "Active"
+        },
+        {
+            "ID": "10",
+            "Name": "Diya",
+            "Branch": "ME",
+            "Score": "78",
+            "Status": "Inactive"
+        }
+    ]
+}
